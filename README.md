@@ -4,6 +4,14 @@ Personal local-first movie and TV website. Node.js (22.13+; tested 26.13.1), nat
 
 **Noncommercial use only. Commercial use is prohibited under the [CineVault Noncommercial License](LICENSE).**
 
+## Screenshots
+
+![Discover in the Glass theme, with a Spotlight slide and release-year and genre filters](docs/screenshots/discover.jpg)
+
+| Explorer | Seat planner | Appearance |
+| --- | --- | --- |
+| [![Explorer graph of connected films](docs/screenshots/explorer.jpg)](docs/screenshots/explorer.jpg) | [![Eye-level view from a selected cinema seat](docs/screenshots/seat-planner.jpg)](docs/screenshots/seat-planner.jpg) | [![Material theme with ambient color and intensity controls](docs/screenshots/appearance.jpg)](docs/screenshots/appearance.jpg) |
+
 ## Launch
 Double-click Start-CineVault.cmd. It checks the local server, starts it in the background if needed, and opens http://127.0.0.1:48765 in the Windows default browser. Alternatively, run npm start and open that URL manually.
 ### Portable Windows app
